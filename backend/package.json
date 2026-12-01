@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "node --watch ./src/index.js",
     "start": "node ./src/index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build:ui": "rm -rf ./src/dist && cd ../frontend && npm run build && cp -r dist ../backend/src/",
+    "deploy:full": "npm run build:ui && git add . && git commit -m 'uibuild' && git push"
   },
   "keywords": [],
   "author": "",
