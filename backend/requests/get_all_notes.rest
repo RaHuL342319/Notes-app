@@ -1,0 +1,18 @@
+GET http://localhost:3001/api/notes
+
+###
+# get note by id
+GET http://localhost:3001/api/notes/6b0d5d77505103fb704148ba
+
+###
+# delete note by id
+DELETE http://localhost:3001/api/notes/6b0d5d77505103fb704148ba
+
+###
+POST http://localhost:3001/api/notes/ HTTP/1.1
+content-type: application/json
+
+{
+    "content": "Postman is the Rest client",
+    "important": true
+}
